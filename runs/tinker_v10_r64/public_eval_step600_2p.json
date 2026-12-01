@@ -1,0 +1,35 @@
+{
+  "endpoint": "http://127.0.0.1:8126",
+  "benchmarks": {
+    "gpqa_diamond": {
+      "n": 198,
+      "failed": 0,
+      "accuracy": 0.45455,
+      "brier": 0.61355,
+      "ece": 0.06874,
+      "aa_decision_score": 62.991,
+      "auroc_error_detection": 0.7559,
+      "acc_top_80pct_confident": 0.5,
+      "wall_s": 33.5,
+      "contamination": {
+        "train_examples_checked": 44883,
+        "overlapping_train_examples": 0
+      }
+    },
+    "mmlu_pro_1k": {
+      "n": 1000,
+      "failed": 0,
+      "accuracy": 0.629,
+      "brier": 0.50093,
+      "ece": 0.07591,
+      "aa_decision_score": 72.64,
+      "auroc_error_detection": 0.8109,
+      "acc_top_80pct_confident": 0.7063,
+      "wall_s": 190.5,
+      "contamination": {
+        "train_examples_checked": 44883,
+        "overlapping_train_examples": 0
+      }
+    }
+  }
+}

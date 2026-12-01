@@ -1,0 +1,54 @@
+{
+ "checkpoint": "tinker://90e16592-1507-55e2-a4cc-d7f7e4c0a49d:train:0/sampler_weights/inkling2_decision_v10_r64_step_600",
+ "sampling_sku": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+ "n": 1324,
+ "calibrated": {
+  "n": 1324,
+  "accuracy": 0.80816,
+  "chance_corrected_acc": 0.71556,
+  "brier": 0.26173,
+  "half_brier": 0.13086,
+  "nll": 0.45636,
+  "ece": 0.04097,
+  "aa_decision_score": 83.865,
+  "avg_confidence": 0.84571
+ },
+ "raw": {
+  "n": 1324,
+  "accuracy": 0.80816,
+  "chance_corrected_acc": 0.71556,
+  "brier": 0.26016,
+  "half_brier": 0.13008,
+  "nll": 0.4515,
+  "ece": 0.02438,
+  "aa_decision_score": 83.904,
+  "avg_confidence": 0.82986
+ },
+ "by_decision_type": {
+  "choice": {
+   "n": 580,
+   "accuracy": 0.88103,
+   "brier": 0.18118
+  },
+  "noul": {
+   "n": 504,
+   "accuracy": 0.84325,
+   "brier": 0.20604
+  },
+  "score": {
+   "n": 240,
+   "accuracy": 0.55833,
+   "brier": 0.57333
+  }
+ },
+ "escalation": {
+  "auroc_error_detection": 0.8327,
+  "acc_with_bottom_20pct_to_perfect_oracle": 0.9071,
+  "errors_caught_in_bottom_20pct": 0.5157,
+  "acc_on_kept_top_80pct": 0.8839
+ },
+ "prompt_tokens": 294706,
+ "option_logprobs_floored": 0,
+ "est_usd": 0.0,
+ "wall_s": 222.9
+}

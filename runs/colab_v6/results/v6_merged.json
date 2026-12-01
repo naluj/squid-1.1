@@ -1,0 +1,99 @@
+{
+  "checkpoint": "v6_merged",
+  "sha256": "13a9e359fc22380af1bc8ef5fe625d3145bca1d3904e3e63c2ab08544c036f2a",
+  "base_model": "thinkingmachines/Inkling-2-Mini",
+  "revision": "c9d028302cd0f035fdf8e7e91f089a4ce94d2195",
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "dtype": "bfloat16",
+  "probe_change": 19.61038851737976,
+  "temperatures": {
+    "default": 1.07163,
+    "choice": 1.12616,
+    "score": 1.01242,
+    "noul": 1.0737
+  },
+  "raw": {
+    "composite": 87.812,
+    "jevbench_231": {
+      "n": 231,
+      "accuracy": 0.87879,
+      "chance_corrected_acc": 0.82237,
+      "brier": 0.17022,
+      "half_brier": 0.08511,
+      "nll": 0.30804,
+      "ece": 0.05575,
+      "aa_decision_score": 89.684,
+      "avg_confidence": 0.86249
+    },
+    "jevbench_hard": {
+      "n": 111,
+      "accuracy": 0.75676,
+      "chance_corrected_acc": 0.63357,
+      "brier": 0.33166,
+      "half_brier": 0.16583,
+      "nll": 0.58627,
+      "ece": 0.12502,
+      "aa_decision_score": 79.546,
+      "avg_confidence": 0.75845
+    },
+    "transfer_v9": {
+      "n": 400,
+      "accuracy": 0.7925,
+      "chance_corrected_acc": 0.67433,
+      "brier": 0.26978,
+      "half_brier": 0.13489,
+      "nll": 0.51686,
+      "ece": 0.02304,
+      "aa_decision_score": 82.88,
+      "avg_confidence": 0.80414
+    },
+    "symmetry": {
+      "n_pairs": 160,
+      "symmetry_score": 91.721,
+      "mean_tv": 0.08279,
+      "flip_rate": 0.06875
+    }
+  },
+  "calibrated": {
+    "composite": 87.783,
+    "jevbench_231": {
+      "n": 231,
+      "accuracy": 0.87879,
+      "chance_corrected_acc": 0.82237,
+      "brier": 0.17168,
+      "half_brier": 0.08584,
+      "nll": 0.31256,
+      "ece": 0.04308,
+      "aa_decision_score": 89.647,
+      "avg_confidence": 0.85115
+    },
+    "jevbench_hard": {
+      "n": 111,
+      "accuracy": 0.75676,
+      "chance_corrected_acc": 0.63357,
+      "brier": 0.33246,
+      "half_brier": 0.16623,
+      "nll": 0.5874,
+      "ece": 0.08878,
+      "aa_decision_score": 79.526,
+      "avg_confidence": 0.74244
+    },
+    "transfer_v9": {
+      "n": 400,
+      "accuracy": 0.7925,
+      "chance_corrected_acc": 0.67433,
+      "brier": 0.27002,
+      "half_brier": 0.13501,
+      "nll": 0.51344,
+      "ece": 0.02356,
+      "aa_decision_score": 82.874,
+      "avg_confidence": 0.7911
+    },
+    "symmetry": {
+      "n_pairs": 160,
+      "symmetry_score": 91.672,
+      "mean_tv": 0.08328,
+      "flip_rate": 0.06875
+    }
+  }
+}

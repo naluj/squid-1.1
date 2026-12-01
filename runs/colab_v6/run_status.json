@@ -1,0 +1,22 @@
+{
+  "status": "completed",
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "dtype": "bfloat16",
+  "batch_size": 2,
+  "assigned_evaluation_gpu": true,
+  "results": {
+    "v6_merged": "runs/colab_v6/results/v6_merged.json",
+    "v5_tail_step_50": "runs/colab_v6/results/v5_tail_step_50.json"
+  },
+  "summary": {
+    "v6_merged_calibrated_composite": 87.783,
+    "v6_merged_raw_composite": 87.812,
+    "v5_tail_step_50_calibrated_composite": 87.966,
+    "v5_tail_step_50_raw_composite": 87.952,
+    "delta_v6_minus_v5_tail": -0.183
+  },
+  "notebook": "https://colab.research.google.com/drive/1sVGvKQjuS-6KRNJ9gm2jUcHBmue-eSyy",
+  "hf_repo": "naluj/inkling2-decision-v6-merged",
+  "verified_adapter_tensors_per_checkpoint": 434,
+  "scorer_replay_v5_tail_composite": 88.522
+}

@@ -1,0 +1,13 @@
+{
+  "model_id": "squid-1.1",
+  "base_model": "thinkingmachines/Inkling-2-Mini",
+  "checkpoint_step": 600,
+  "lora_r": 64,
+  "effort": 0.0,
+  "temperatures": {
+    "default": 0.88375,
+    "choice": 0.88894,
+    "score": 0.81411,
+    "noul": 1.01255
+  }
+}

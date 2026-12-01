@@ -1,0 +1,14 @@
+{
+  "salt": "aa_phase0_v1",
+  "when2call": {
+    "total": 3423,
+    "dev": 1648,
+    "report": 1775
+  },
+  "onet": {
+    "total": 6611,
+    "dev": 3339,
+    "report": 3272,
+    "over_26_options": 58
+  }
+}

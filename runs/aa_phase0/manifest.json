@@ -1,0 +1,42 @@
+{
+  "seed": 2026,
+  "public_splits": {
+    "salt": "aa_phase0_v1",
+    "when2call": {
+      "total": 3423,
+      "dev": 1648,
+      "report": 1775
+    },
+    "onet": {
+      "total": 6611,
+      "dev": 3339,
+      "report": 3272,
+      "over_26_options": 58
+    }
+  },
+  "paperclip_analog": {
+    "docs": 60,
+    "questions_per_doc": 15,
+    "total_decisions": 900,
+    "injected_docs": 10,
+    "avg_chars": 17754.4
+  },
+  "omniscience_analog": {
+    "items": 300,
+    "source": "ArtificialAnalysis/AA-Omniscience-Public-v1.1"
+  },
+  "symmetry_analog": {
+    "groups": 90,
+    "forms_per_group": 4,
+    "total_items": 360,
+    "by_pool": {
+      "aegis2_safety": 30,
+      "omniscience": 30,
+      "when2call": 30
+    }
+  },
+  "contamination": {
+    "train_examples_checked": 92193,
+    "overlapping_train_examples": 0
+  }
+}

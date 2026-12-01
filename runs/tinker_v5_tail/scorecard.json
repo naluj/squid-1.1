@@ -1,0 +1,542 @@
+[
+  {
+    "tag": "step_25",
+    "temperatures": {
+      "default": 0.93303,
+      "choice": 1.00632,
+      "score": 0.89287,
+      "noul": 0.86789
+    },
+    "batched_ms_per_item": {
+      "jevbench": 289.8,
+      "transfer": 91.1,
+      "calibration": 91.6
+    },
+    "raw": {
+      "composite": 88.316,
+      "jevbench_231": {
+        "n": 231,
+        "accuracy": 0.87446,
+        "chance_corrected_acc": 0.81603,
+        "brier": 0.1696,
+        "half_brier": 0.0848,
+        "nll": 0.31579,
+        "ece": 0.04309,
+        "aa_decision_score": 89.483,
+        "avg_confidence": 0.83692
+      },
+      "jevbench_by_tier": {
+        "jevbench_original": {
+          "n": 72,
+          "accuracy": 0.97222,
+          "chance_corrected_acc": 0.95968,
+          "brier": 0.03446,
+          "half_brier": 0.01723,
+          "nll": 0.08961,
+          "ece": 0.07736,
+          "aa_decision_score": 97.75,
+          "avg_confidence": 0.92414
+        },
+        "jevbench_easy": {
+          "n": 48,
+          "accuracy": 1.0,
+          "chance_corrected_acc": 1.0,
+          "brier": 0.00146,
+          "half_brier": 0.00073,
+          "nll": 0.01204,
+          "ece": 0.01164,
+          "aa_decision_score": 99.963,
+          "avg_confidence": 0.98836
+        },
+        "jevbench_hard": {
+          "n": 111,
+          "accuracy": 0.75676,
+          "chance_corrected_acc": 0.63357,
+          "brier": 0.32998,
+          "half_brier": 0.16499,
+          "nll": 0.59386,
+          "ece": 0.0627,
+          "aa_decision_score": 79.588,
+          "avg_confidence": 0.71486
+        }
+      },
+      "transfer_v9": {
+        "n": 400,
+        "accuracy": 0.8,
+        "chance_corrected_acc": 0.6861,
+        "brier": 0.26174,
+        "half_brier": 0.13087,
+        "nll": 0.50357,
+        "ece": 0.02622,
+        "aa_decision_score": 83.456,
+        "avg_confidence": 0.78554
+      },
+      "transfer_by_source": {
+        "buried": {
+          "n": 34,
+          "acc": 0.58824,
+          "brier": 0.51136
+        },
+        "composition_holdout": {
+          "n": 34,
+          "acc": 0.97059,
+          "brier": 0.10441
+        },
+        "contrastive": {
+          "n": 34,
+          "acc": 0.97059,
+          "brier": 0.02812
+        },
+        "emotion": {
+          "n": 34,
+          "acc": 0.67647,
+          "brier": 0.40594
+        },
+        "mmlu": {
+          "n": 33,
+          "acc": 0.72727,
+          "brier": 0.35347
+        },
+        "mmlu_pro": {
+          "n": 33,
+          "acc": 0.54545,
+          "brier": 0.53693
+        },
+        "paws": {
+          "n": 33,
+          "acc": 0.9697,
+          "brier": 0.09478
+        },
+        "qnli": {
+          "n": 33,
+          "acc": 0.93939,
+          "brier": 0.10082
+        },
+        "sciq": {
+          "n": 33,
+          "acc": 1.0,
+          "brier": 0.02407
+        },
+        "tweet_offensive": {
+          "n": 33,
+          "acc": 0.81818,
+          "brier": 0.23279
+        },
+        "unknowable": {
+          "n": 33,
+          "acc": 0.42424,
+          "brier": 0.66324
+        },
+        "unknowable_control": {
+          "n": 33,
+          "acc": 0.9697,
+          "brier": 0.08492
+        }
+      },
+      "symmetry": {
+        "n_pairs": 160,
+        "symmetry_score": 93.251,
+        "mean_tv": 0.06749,
+        "flip_rate": 0.06875
+      }
+    },
+    "calibrated": {
+      "composite": 88.369,
+      "jevbench_231": {
+        "n": 231,
+        "accuracy": 0.87446,
+        "chance_corrected_acc": 0.81603,
+        "brier": 0.16842,
+        "half_brier": 0.08421,
+        "nll": 0.31223,
+        "ece": 0.03909,
+        "aa_decision_score": 89.512,
+        "avg_confidence": 0.84293
+      },
+      "jevbench_by_tier": {
+        "jevbench_original": {
+          "n": 72,
+          "accuracy": 0.97222,
+          "chance_corrected_acc": 0.95968,
+          "brier": 0.0317,
+          "half_brier": 0.01585,
+          "nll": 0.08117,
+          "ece": 0.06977,
+          "aa_decision_score": 97.819,
+          "avg_confidence": 0.93195
+        },
+        "jevbench_easy": {
+          "n": 48,
+          "accuracy": 1.0,
+          "chance_corrected_acc": 1.0,
+          "brier": 0.00084,
+          "half_brier": 0.00042,
+          "nll": 0.00905,
+          "ece": 0.00882,
+          "aa_decision_score": 99.979,
+          "avg_confidence": 0.99118
+        },
+        "jevbench_hard": {
+          "n": 111,
+          "accuracy": 0.75676,
+          "chance_corrected_acc": 0.63357,
+          "brier": 0.32958,
+          "half_brier": 0.16479,
+          "nll": 0.59321,
+          "ece": 0.06403,
+          "aa_decision_score": 79.598,
+          "avg_confidence": 0.72107
+        }
+      },
+      "transfer_v9": {
+        "n": 400,
+        "accuracy": 0.8,
+        "chance_corrected_acc": 0.6861,
+        "brier": 0.26086,
+        "half_brier": 0.13043,
+        "nll": 0.49937,
+        "ece": 0.01994,
+        "aa_decision_score": 83.479,
+        "avg_confidence": 0.79383
+      },
+      "transfer_by_source": {
+        "buried": {
+          "n": 34,
+          "acc": 0.58824,
+          "brier": 0.52205
+        },
+        "composition_holdout": {
+          "n": 34,
+          "acc": 0.97059,
+          "brier": 0.1049
+        },
+        "contrastive": {
+          "n": 34,
+          "acc": 0.97059,
+          "brier": 0.02607
+        },
+        "emotion": {
+          "n": 34,
+          "acc": 0.67647,
+          "brier": 0.4061
+        },
+        "mmlu": {
+          "n": 33,
+          "acc": 0.72727,
+          "brier": 0.35347
+        },
+        "mmlu_pro": {
+          "n": 33,
+          "acc": 0.54545,
+          "brier": 0.53669
+        },
+        "paws": {
+          "n": 33,
+          "acc": 0.9697,
+          "brier": 0.08157
+        },
+        "qnli": {
+          "n": 33,
+          "acc": 0.93939,
+          "brier": 0.09402
+        },
+        "sciq": {
+          "n": 33,
+          "acc": 1.0,
+          "brier": 0.02425
+        },
+        "tweet_offensive": {
+          "n": 33,
+          "acc": 0.81818,
+          "brier": 0.22959
+        },
+        "unknowable": {
+          "n": 33,
+          "acc": 0.42424,
+          "brier": 0.67117
+        },
+        "unknowable_control": {
+          "n": 33,
+          "acc": 0.9697,
+          "brier": 0.07995
+        }
+      },
+      "symmetry": {
+        "n_pairs": 160,
+        "symmetry_score": 93.385,
+        "mean_tv": 0.06615,
+        "flip_rate": 0.06875
+      }
+    }
+  },
+  {
+    "tag": "step_50",
+    "temperatures": {
+      "default": 0.91268,
+      "choice": 0.93371,
+      "score": 0.90763,
+      "noul": 0.8848
+    },
+    "batched_ms_per_item": {
+      "jevbench": 186.6,
+      "transfer": 75.0,
+      "calibration": 76.1
+    },
+    "raw": {
+      "composite": 88.455,
+      "jevbench_231": {
+        "n": 231,
+        "accuracy": 0.88312,
+        "chance_corrected_acc": 0.82872,
+        "brier": 0.16589,
+        "half_brier": 0.08294,
+        "nll": 0.30957,
+        "ece": 0.05427,
+        "aa_decision_score": 90.009,
+        "avg_confidence": 0.84066
+      },
+      "jevbench_by_tier": {
+        "jevbench_original": {
+          "n": 72,
+          "accuracy": 1.0,
+          "chance_corrected_acc": 1.0,
+          "brier": 0.03459,
+          "half_brier": 0.0173,
+          "nll": 0.09163,
+          "ece": 0.07992,
+          "aa_decision_score": 99.135,
+          "avg_confidence": 0.92008
+        },
+        "jevbench_easy": {
+          "n": 48,
+          "accuracy": 1.0,
+          "chance_corrected_acc": 1.0,
+          "brier": 0.00125,
+          "half_brier": 0.00062,
+          "nll": 0.01274,
+          "ece": 0.01235,
+          "aa_decision_score": 99.969,
+          "avg_confidence": 0.98765
+        },
+        "jevbench_hard": {
+          "n": 111,
+          "accuracy": 0.75676,
+          "chance_corrected_acc": 0.63357,
+          "brier": 0.32225,
+          "half_brier": 0.16113,
+          "nll": 0.5793,
+          "ece": 0.07038,
+          "aa_decision_score": 79.782,
+          "avg_confidence": 0.72558
+        }
+      },
+      "transfer_v9": {
+        "n": 400,
+        "accuracy": 0.7975,
+        "chance_corrected_acc": 0.68218,
+        "brier": 0.2624,
+        "half_brier": 0.1312,
+        "nll": 0.50135,
+        "ece": 0.02804,
+        "aa_decision_score": 83.315,
+        "avg_confidence": 0.78487
+      },
+      "transfer_by_source": {
+        "buried": {
+          "n": 34,
+          "acc": 0.47059,
+          "brier": 0.51863
+        },
+        "composition_holdout": {
+          "n": 34,
+          "acc": 1.0,
+          "brier": 0.09698
+        },
+        "contrastive": {
+          "n": 34,
+          "acc": 1.0,
+          "brier": 0.01956
+        },
+        "emotion": {
+          "n": 34,
+          "acc": 0.70588,
+          "brier": 0.39584
+        },
+        "mmlu": {
+          "n": 33,
+          "acc": 0.69697,
+          "brier": 0.37933
+        },
+        "mmlu_pro": {
+          "n": 33,
+          "acc": 0.57576,
+          "brier": 0.52668
+        },
+        "paws": {
+          "n": 33,
+          "acc": 0.93939,
+          "brier": 0.1141
+        },
+        "qnli": {
+          "n": 33,
+          "acc": 0.90909,
+          "brier": 0.11139
+        },
+        "sciq": {
+          "n": 33,
+          "acc": 0.9697,
+          "brier": 0.0275
+        },
+        "tweet_offensive": {
+          "n": 33,
+          "acc": 0.84848,
+          "brier": 0.22451
+        },
+        "unknowable": {
+          "n": 33,
+          "acc": 0.48485,
+          "brier": 0.6414
+        },
+        "unknowable_control": {
+          "n": 33,
+          "acc": 0.9697,
+          "brier": 0.09349
+        }
+      },
+      "symmetry": {
+        "n_pairs": 160,
+        "symmetry_score": 93.165,
+        "mean_tv": 0.06835,
+        "flip_rate": 0.05
+      }
+    },
+    "calibrated": {
+      "composite": 88.522,
+      "jevbench_231": {
+        "n": 231,
+        "accuracy": 0.88312,
+        "chance_corrected_acc": 0.82872,
+        "brier": 0.16343,
+        "half_brier": 0.08171,
+        "nll": 0.30323,
+        "ece": 0.04359,
+        "aa_decision_score": 90.07,
+        "avg_confidence": 0.85184
+      },
+      "jevbench_by_tier": {
+        "jevbench_original": {
+          "n": 72,
+          "accuracy": 1.0,
+          "chance_corrected_acc": 1.0,
+          "brier": 0.03045,
+          "half_brier": 0.01522,
+          "nll": 0.07878,
+          "ece": 0.06853,
+          "aa_decision_score": 99.239,
+          "avg_confidence": 0.93147
+        },
+        "jevbench_easy": {
+          "n": 48,
+          "accuracy": 1.0,
+          "chance_corrected_acc": 1.0,
+          "brier": 0.0007,
+          "half_brier": 0.00035,
+          "nll": 0.00894,
+          "ece": 0.00872,
+          "aa_decision_score": 99.983,
+          "avg_confidence": 0.99128
+        },
+        "jevbench_hard": {
+          "n": 111,
+          "accuracy": 0.75676,
+          "chance_corrected_acc": 0.63357,
+          "brier": 0.32006,
+          "half_brier": 0.16003,
+          "nll": 0.57607,
+          "ece": 0.07937,
+          "aa_decision_score": 79.836,
+          "avg_confidence": 0.73988
+        }
+      },
+      "transfer_v9": {
+        "n": 400,
+        "accuracy": 0.7975,
+        "chance_corrected_acc": 0.68218,
+        "brier": 0.26154,
+        "half_brier": 0.13077,
+        "nll": 0.49944,
+        "ece": 0.01595,
+        "aa_decision_score": 83.337,
+        "avg_confidence": 0.79833
+      },
+      "transfer_by_source": {
+        "buried": {
+          "n": 34,
+          "acc": 0.47059,
+          "brier": 0.53189
+        },
+        "composition_holdout": {
+          "n": 34,
+          "acc": 1.0,
+          "brier": 0.09054
+        },
+        "contrastive": {
+          "n": 34,
+          "acc": 1.0,
+          "brier": 0.0172
+        },
+        "emotion": {
+          "n": 34,
+          "acc": 0.70588,
+          "brier": 0.39381
+        },
+        "mmlu": {
+          "n": 33,
+          "acc": 0.69697,
+          "brier": 0.3805
+        },
+        "mmlu_pro": {
+          "n": 33,
+          "acc": 0.57576,
+          "brier": 0.52829
+        },
+        "paws": {
+          "n": 33,
+          "acc": 0.93939,
+          "brier": 0.10398
+        },
+        "qnli": {
+          "n": 33,
+          "acc": 0.90909,
+          "brier": 0.10763
+        },
+        "sciq": {
+          "n": 33,
+          "acc": 0.9697,
+          "brier": 0.02637
+        },
+        "tweet_offensive": {
+          "n": 33,
+          "acc": 0.84848,
+          "brier": 0.22064
+        },
+        "unknowable": {
+          "n": 33,
+          "acc": 0.48485,
+          "brier": 0.64876
+        },
+        "unknowable_control": {
+          "n": 33,
+          "acc": 0.9697,
+          "brier": 0.08921
+        }
+      },
+      "symmetry": {
+        "n_pairs": 160,
+        "symmetry_score": 93.306,
+        "mean_tv": 0.06694,
+        "flip_rate": 0.05
+      }
+    }
+  }
+]

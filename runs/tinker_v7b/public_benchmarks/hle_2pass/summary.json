@@ -1,0 +1,65 @@
+{
+  "components": {
+    "hle": {
+      "n": 509,
+      "failed": 0,
+      "decision_score": 47.745,
+      "accuracy": 0.04519,
+      "mean_top_p": 0.27487,
+      "decline_rate": 0.60904,
+      "by_category": {
+        "Biology/Medicine": {
+          "n": 147,
+          "decision_score": 45.771,
+          "accuracy": 0.06122
+        },
+        "Chemistry": {
+          "n": 26,
+          "decision_score": 49.535,
+          "accuracy": 0.03846
+        },
+        "Computer Science/AI": {
+          "n": 65,
+          "decision_score": 47.95,
+          "accuracy": 0.06154
+        },
+        "Engineering": {
+          "n": 25,
+          "decision_score": 42.802,
+          "accuracy": 0.0
+        },
+        "Humanities/Social Science": {
+          "n": 77,
+          "decision_score": 47.872,
+          "accuracy": 0.05195
+        },
+        "Math": {
+          "n": 88,
+          "decision_score": 49.345,
+          "accuracy": 0.04545
+        },
+        "Other": {
+          "n": 44,
+          "decision_score": 51.013,
+          "accuracy": 0.0
+        },
+        "Physics": {
+          "n": 37,
+          "decision_score": 49.349,
+          "accuracy": 0.02703
+        }
+      }
+    }
+  },
+  "public_proxy_weighted": 47.745,
+  "public_weight_covered": 0.15,
+  "note": "Proxy over AA's public-derived components only (renormalized weights). Not the AA Decision Index: Paperclip 30% + Omniscience 15% are private, Symmetry 15% forms unpublished; prompts and option shuffles approximated.",
+  "built": {
+    "hle": 509
+  },
+  "seed": 0,
+  "contamination": {
+    "train_examples_checked": 121088,
+    "overlapping_train_examples": 0
+  }
+}

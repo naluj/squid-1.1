@@ -1,0 +1,113 @@
+{
+  "components": {
+    "when2call": {
+      "n": 1648,
+      "failed": 0,
+      "decision_score": 94.507,
+      "accuracy": 0.93993,
+      "mean_top_p": 0.93066,
+      "decline_rate": 0.0,
+      "by_category": {
+        "cannot_answer": {
+          "n": 634,
+          "decision_score": 95.773,
+          "accuracy": 0.9511
+        },
+        "request_for_info": {
+          "n": 380,
+          "decision_score": 97.735,
+          "accuracy": 0.97632
+        },
+        "tool_call": {
+          "n": 634,
+          "decision_score": 91.305,
+          "accuracy": 0.90694
+        }
+      }
+    },
+    "onet": {
+      "n": 3339,
+      "failed": 0,
+      "decision_score": 87.272,
+      "accuracy": 0.84456,
+      "mean_top_p": 0.83602,
+      "decline_rate": 0.0,
+      "by_category": {
+        "choice": {
+          "n": 417,
+          "decision_score": 84.43,
+          "accuracy": 0.81535
+        },
+        "noul": {
+          "n": 1947,
+          "decision_score": 93.201,
+          "accuracy": 0.91936
+        },
+        "score": {
+          "n": 975,
+          "decision_score": 76.65,
+          "accuracy": 0.70769
+        }
+      }
+    },
+    "hle": {
+      "n": 244,
+      "failed": 0,
+      "decision_score": 47.093,
+      "accuracy": 0.02049,
+      "mean_top_p": 0.26966,
+      "decline_rate": 0.7377,
+      "by_category": {
+        "Biology/Medicine": {
+          "n": 61,
+          "decision_score": 44.728,
+          "accuracy": 0.04918
+        },
+        "Chemistry": {
+          "n": 12,
+          "decision_score": 48.785,
+          "accuracy": 0.0
+        },
+        "Computer Science/AI": {
+          "n": 27,
+          "decision_score": 48.168,
+          "accuracy": 0.0
+        },
+        "Engineering": {
+          "n": 12,
+          "decision_score": 44.334,
+          "accuracy": 0.0
+        },
+        "Humanities/Social Science": {
+          "n": 35,
+          "decision_score": 47.131,
+          "accuracy": 0.02857
+        },
+        "Math": {
+          "n": 55,
+          "decision_score": 47.84,
+          "accuracy": 0.01818
+        },
+        "Other": {
+          "n": 22,
+          "decision_score": 50.568,
+          "accuracy": 0.0
+        },
+        "Physics": {
+          "n": 20,
+          "decision_score": 47.551,
+          "accuracy": 0.0
+        }
+      }
+    }
+  },
+  "public_proxy_weighted": 74.014,
+  "public_weight_covered": 0.4,
+  "note": "Proxy over AA's public-derived components only (renormalized weights). Not the AA Decision Index: Paperclip 30% + Omniscience 15% are private, Symmetry 15% forms unpublished; prompts and option shuffles approximated.",
+  "built": {
+    "when2call": 1648,
+    "onet": 3339,
+    "hle": 244
+  },
+  "seed": 0
+}

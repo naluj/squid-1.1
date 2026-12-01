@@ -1,0 +1,19 @@
+{
+  "step": 50,
+  "composite": 88.522,
+  "tinker_checkpoint": "tinker://d40cad65-d387-5ae5-bdd3-bd26877cecdc:train:0/sampler_weights/inkling2_decision_v5_tail_step_50",
+  "tinker_external_weights": "tinker://d40cad65-d387-5ae5-bdd3-bd26877cecdc:train:0/external_weights/inkling2_decision_v5_tail_step_50",
+  "tinker_state_checkpoint": "tinker://d40cad65-d387-5ae5-bdd3-bd26877cecdc:train:0/weights/inkling2_decision_v5_tail_step_50",
+  "temperatures": {
+    "default": 0.91268,
+    "choice": 0.93371,
+    "score": 0.90763,
+    "noul": 0.8848
+  },
+  "model_name": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "effort": 0.0,
+  "jevbench_231_acc": 0.88312,
+  "jevbench_hard_acc": 0.75676,
+  "transfer_v9_acc": 0.7975,
+  "symmetry_score": 93.306
+}

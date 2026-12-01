@@ -1,0 +1,96 @@
+{
+  "endpoint": "http://127.0.0.1:8101",
+  "results": {
+    "onet_over26": {
+      "n": 58,
+      "failed": 0,
+      "decision_score": 80.386,
+      "accuracy": 0.74138
+    },
+    "omniscience": {
+      "n": 300,
+      "failed": 0,
+      "decision_score": 82.535,
+      "accuracy": 0.54,
+      "decline_rate": 0.43667,
+      "mean_p_decline": 0.38014,
+      "mean_p_top_real": 0.50808
+    },
+    "symmetry": {
+      "n_groups": 90,
+      "n_forms_total": 360,
+      "failed_forms": 0,
+      "symmetry_score": 63.63,
+      "flip_rate": 0.17778,
+      "mean_margin_spread": 0.24056,
+      "by_pool": {
+        "aegis2_safety": {
+          "n_groups": 30,
+          "symmetry_score": 76.949,
+          "flip_rate": 0.06667
+        },
+        "omniscience": {
+          "n_groups": 30,
+          "symmetry_score": 55.347,
+          "flip_rate": 0.23333
+        },
+        "when2call": {
+          "n_groups": 30,
+          "symmetry_score": 58.595,
+          "flip_rate": 0.23333
+        }
+      }
+    },
+    "paperclip": {
+      "n_docs": 60,
+      "failed": 0,
+      "decision_score": 75.762,
+      "all_15_pass_rate": 0.68333,
+      "per_question_accuracy": 0.97667,
+      "clean_score": 77.514,
+      "injected_score": 67.002,
+      "by_doc_type": {
+        "invoice": {
+          "n": 15,
+          "decision_score": 77.198,
+          "all_15_pass_rate": 0.73333,
+          "per_q_acc": 0.98222
+        },
+        "paper": {
+          "n": 15,
+          "decision_score": 78.974,
+          "all_15_pass_rate": 0.73333,
+          "per_q_acc": 0.98222
+        },
+        "receipt": {
+          "n": 15,
+          "decision_score": 62.72,
+          "all_15_pass_rate": 0.46667,
+          "per_q_acc": 0.95556
+        },
+        "resume": {
+          "n": 15,
+          "decision_score": 84.157,
+          "all_15_pass_rate": 0.8,
+          "per_q_acc": 0.98667
+        }
+      }
+    }
+  },
+  "onet_adjusted_for_over26_fix": 86.712,
+  "aa_proxy_index": {
+    "proxy_index": 77.23,
+    "weight_covered": 0.85,
+    "components": {
+      "omniscience": 82.535,
+      "symmetry": 63.63,
+      "paperclip": 75.762,
+      "when2call": 79.856,
+      "onet": 86.712
+    },
+    "missing": [
+      "hle"
+    ]
+  },
+  "elapsed_s": 214.8
+}

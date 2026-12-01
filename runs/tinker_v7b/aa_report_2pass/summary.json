@@ -1,0 +1,66 @@
+{
+  "components": {
+    "when2call": {
+      "n": 1775,
+      "failed": 0,
+      "decision_score": 88.121,
+      "accuracy": 0.85972,
+      "mean_top_p": 0.78799,
+      "decline_rate": 0.0,
+      "by_category": {
+        "cannot_answer": {
+          "n": 661,
+          "decision_score": 85.098,
+          "accuracy": 0.823
+        },
+        "request_for_info": {
+          "n": 453,
+          "decision_score": 95.494,
+          "accuracy": 0.95143
+        },
+        "tool_call": {
+          "n": 661,
+          "decision_score": 86.091,
+          "accuracy": 0.83359
+        }
+      }
+    },
+    "onet": {
+      "n": 3272,
+      "failed": 0,
+      "decision_score": 87.571,
+      "accuracy": 0.85758,
+      "mean_top_p": 0.78544,
+      "decline_rate": 0.0,
+      "by_category": {
+        "choice": {
+          "n": 435,
+          "decision_score": 81.658,
+          "accuracy": 0.7908
+        },
+        "noul": {
+          "n": 1843,
+          "decision_score": 93.791,
+          "accuracy": 0.92892
+        },
+        "score": {
+          "n": 994,
+          "decision_score": 78.626,
+          "accuracy": 0.75453
+        }
+      }
+    }
+  },
+  "public_proxy_weighted": 87.791,
+  "public_weight_covered": 0.25,
+  "note": "Proxy over AA's public-derived components only (renormalized weights). Not the AA Decision Index: Paperclip 30% + Omniscience 15% are private, Symmetry 15% forms unpublished; prompts and option shuffles approximated.",
+  "built": {
+    "when2call": 1775,
+    "onet": 3272
+  },
+  "seed": 0,
+  "contamination": {
+    "train_examples_checked": 121088,
+    "overlapping_train_examples": 0
+  }
+}
