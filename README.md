@@ -1,5 +1,7 @@
 # Squid 1.1 (`squid-1.1`)
 
+![squid-1.1 Overall Decision Index](assets/overall_decision_index.png)
+
 An open-weights, calibrated **System One decision model** (`v10_r64`, step 600) post-trained from scratch as a rank-64 LoRA adapter on [`thinkingmachines/Inkling-2-Mini`](https://huggingface.co/thinkingmachines/Inkling-2-Mini) (Apache 2.0, 26.4B total / 3.4B active looped-MoE).
 
 - **Hugging Face weights (`v10_r64` step 600, Apache 2.0 PEFT LoRA):** [`naluj/squid-1.1`](https://huggingface.co/naluj/squid-1.1)
@@ -23,6 +25,16 @@ Given a structured or free-text state, a question, and candidate options, Squid 
 ---
 
 ## Benchmarks
+
+### Same-Scale Local Proxy Comparison vs. Frontier Decision Models
+
+All 6 models (`d1.3-ultra`, `squid-1.1`, `Jev 1.14`, `Gemini Dec 1`, `squid-1`, and `GPT-6 Luna`) were evaluated on the exact same held-out `report` splits (`EvalSafe-O*NET`, `When2Call`, `HLE-MultiChoice v1.1`) and local dev analogs (`AA-Paperclip`, `AA-Omniscience`, `AA-Symmetry`) with **0 failures**:
+
+![AA-Paperclip comparison](assets/aa_paperclip.png)
+
+![AA-Omniscience comparison](assets/aa_omniscience.png)
+
+![When2Call comparison](assets/when2call.png)
 
 ### 1. Public-derived AA Decision Index v2.1 proxies (`scripts/bench_aa_proxy.py`)
 

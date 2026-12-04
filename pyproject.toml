@@ -1,7 +1,7 @@
 [project]
 name = "decisions"
 version = "0.1.0"
-description = "Squid (squid-1): Calibrated System One decision model built on thinkingmachines/Inkling-2-Mini"
+description = "Squid 1.1 (squid-1.1): Calibrated System One decision model built on thinkingmachines/Inkling-2-Mini"
 license = { text = "Apache-2.0" }
 requires-python = ">=3.11,<3.13"
 dependencies = [

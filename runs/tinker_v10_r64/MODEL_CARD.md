@@ -22,6 +22,8 @@ tags:
 
 # squid-1.1
 
+![squid-1.1 Overall Decision Index](../../assets/overall_decision_index.png)
+
 `squid-1.1` (`v10_r64`, step 600) is an open-weights, calibrated **System One decision model** post-trained from scratch as a rank-64 LoRA adapter on [`Inkling-2-Mini`](https://huggingface.co/thinkingmachines/Inkling-2-Mini) (26.4B total / 3.4B active looped-MoE).
 Given a state, a question, and candidate options, it returns calibrated probabilities over every valid option in a **single forward pass at `effort=0.0`**, without generating chain-of-thought tokens.
 
@@ -115,6 +117,16 @@ Convert valid option-token logits to calibrated probabilities via per-type tempe
 For best symmetry and Brier calibration, score the original and reversed option orders in parallel and average aligned probabilities: `0.5 * (p_orig + p_rev[::-1])`.
 
 ## Performance
+
+### Same-Scale Local Proxy Comparison vs. Frontier Decision Models
+
+All 6 models (`d1.3-ultra`, `squid-1.1`, `Jev 1.14`, `Gemini Dec 1`, `squid-1`, and `GPT-6 Luna`) were evaluated on the exact same held-out `report` splits (`EvalSafe-O*NET`, `When2Call`, `HLE-MultiChoice v1.1`) and local dev analogs (`AA-Paperclip`, `AA-Omniscience`, `AA-Symmetry`) with **0 failures**:
+
+![AA-Paperclip comparison](../../assets/aa_paperclip.png)
+
+![AA-Omniscience comparison](../../assets/aa_omniscience.png)
+
+![When2Call comparison](../../assets/when2call.png)
 
 ### AA Decision Index v2.1 — Public-Component Proxy
 

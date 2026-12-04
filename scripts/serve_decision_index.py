@@ -12,7 +12,7 @@ from safetensors import safe_open
 BASE = "thinkingmachines/Inkling-2-Mini"
 BASE_REVISION = "c9d028302cd0f035fdf8e7e91f089a4ce94d2195"
 ADAPTER = "naluj/squid-1.1"
-ADAPTER_REVISION = "dd6a68b8389cc5150fa0e5d78d4731953f33a046"
+ADAPTER_REVISION = "e35382eefd48ca98b55c9faa3d5830966ffd95a5"
 MAX_PROMPT_TOKENS = 32768
 ATTENTION_WEIGHTS = {
     "wq_du": "q_proj.linear",
